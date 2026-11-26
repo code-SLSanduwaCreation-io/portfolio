@@ -47,3 +47,7 @@ Keep project descriptions aligned with the CV and actual implementation. Label c
 ## Interactive public demos
 
 [Developer Lab](https://code-slsanduwacreation-io.github.io/portfolio/demos/) provides four standalone browser-based demos with synthetic data. See [demo documentation](demos/README.md) for features, local testing and limitations. No private project code or live credentials are needed.
+
+## Studio visual system
+
+The portfolio adds an original IDE-inspired visual layer (`studio.css`) and interactive behavior (`studio.js`): editable-view code tabs (illustrative snippets), conceptual animated architecture, pointer glow, keyboard quick navigation, and an honest planned-learning section. The Developer Lab retains its separate interface and source. No external animation library or credentials are required. Browser smoke testing is still required after deployment.
