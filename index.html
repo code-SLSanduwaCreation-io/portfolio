@@ -1,329 +1,39 @@
-<!DOCTYPE html>
-<html lang="en">
-
+<!doctype html>
+<html lang="en" data-theme="dark">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SL Sanduwa creation | Professional Web Designer & Developer</title>
-    <meta name="description"
-        content="Portfolio of SL Creation Sanduwa - Designing & Developing Modern Digital Experiences.">
-
-    <!-- Google Fonts: 'Outfit' for a modern, geometric look -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
-
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anushka Sandaruwan Gunawardhana | Software Engineering Portfolio</title>
+<meta name="description" content="Software engineering undergraduate in Sri Lanka. Selected web development, AI applications and automation projects.">
+<meta name="theme-color" content="#0a101b"><link rel="stylesheet" href="style.css"><script defer src="script.js"></script>
 </head>
-
 <body>
-
-    <!-- Canvas Background -->
-    <canvas id="bg-canvas"></canvas>
-
-    <!-- Custom Cursor -->
-    <div class="cursor-dot"></div>
-    <div class="cursor-outline"></div>
-
-    <!-- Navigation -->
-    <nav id="navbar">
-        <div class="container nav-content glass" style="border-radius: 50px; padding: 10px 30px;">
-            <a href="#" class="logo">SL <span>Sanduwa</span> Creation</a>
-            <ul class="nav-links">
-                <li><a href="#about" class="hover-target">About</a></li>
-                <li><a href="#services" class="hover-target">Services</a></li>
-                <li><a href="#projects" class="hover-target">Work</a></li>
-                <li><a href="#contact" class="hover-target">Contact</a></li>
-            </ul>
-            <button id="theme-toggle" class="theme-toggle hover-target">☀ Light</button>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <header class="hero">
-        <div class="container hero-content">
-            <h1 id="hero-title">Designing & Developing<br><span id="typewriter" class="typing-cursor"></span></h1>
-            <p>Hi, I'm SL Sanduwa creation. A Professional Web Designer & Developer crafting ultra-modern,
-                high-performance digital experiences.</p>
-            <div class="cta-group">
-                <a href="#projects" class="btn btn-primary hover-target">View Work</a>
-                <a href="#contact" class="btn btn-glass hover-target">Contact Me</a>
-            </div>
-        </div>
-    </header>
-
-    <!-- About Section -->
-    <section id="about">
-        <div class="container">
-            <h2 class="section-title hidden-el">About Me</h2>
-            <div class="about-grid">
-                <div class="bio-card glass hidden-el">
-                    <h3>Who Am I?</h3>
-                    <br>
-                    <p class="bio-text">
-                        I am a passionate developer and designer based at SL Sanduwa creation. With a deep understanding
-                        of both the creative and technical sides of the web, I build solutions that are not only
-                        visually stunning but also robust and scalable.
-                    </p>
-                    <p class="bio-text">
-                        My goal is to transform complex problems into intuitive, user-centric designs that leave a
-                        lasting impression. I specialize in futuristic interfaces, animations, and seamless
-                        interactions.
-                    </p>
-                </div>
-                <div class="skills-container glass hidden-el" style="padding: 2.5rem; border-radius: 20px;">
-                    <h3>My Skills</h3>
-                    <br>
-
-                    <div class="skill-bar">
-                        <div class="skill-info">
-                            <span>HTML5 & CSS3</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="progress-bg">
-                            <div class="progress-fill" data-width="95%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar">
-                        <div class="skill-info">
-                            <span>JavaScript (ES6+)</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress-bg">
-                            <div class="progress-fill" data-width="90%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar">
-                        <div class="skill-info">
-                            <span>UI/UX Design</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress-bg">
-                            <div class="progress-fill" data-width="85%"></div>
-                        </div>
-                    </div>
-
-                    <div class="skill-bar">
-                        <div class="skill-info">
-                            <span>Animation & Motion</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bg">
-                            <div class="progress-fill" data-width="80%"></div>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section id="services">
-        <div class="container">
-            <h2 class="section-title hidden-el">My Services</h2>
-            <div class="services-grid">
-                <!-- Service 1 -->
-                <div class="service-card glass hidden-el">
-                    <div class="service-icon">💻</div>
-                    <h3>Web Development</h3>
-                    <p>Clean, semantic, and efficient code using the latest technologies. From static sites to complex
-                        web apps.</p>
-                </div>
-                <!-- Service 2 -->
-                <div class="service-card glass hidden-el">
-                    <div class="service-icon">🎨</div>
-                    <h3>UI/UX Design</h3>
-                    <p>User-centric design combined with stunning aesthetics to create interfaces that users love.</p>
-                </div>
-                <!-- Service 3 -->
-                <div class="service-card glass hidden-el">
-                    <div class="service-icon">✨</div>
-                    <h3>Motion Graphics</h3>
-                    <p>Adding life to your website with smooth animations, transitions, and interactive elements.</p>
-                </div>
-                <!-- Service 4 -->
-                <div class="service-card glass hidden-el">
-                    <div class="service-icon">🚀</div>
-                    <h3>Branding</h3>
-                    <p>Crafting memorable logos and visual identities that define your brand in the digital space.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects">
-        <div class="container">
-            <h2 class="section-title hidden-el">Selected Work</h2>
-            <div class="projects-grid">
-
-                <!-- Project 1 -->
-                <div class="project-card glass hidden-el">
-                    <div class="project-inner">
-                        <div class="project-img-wrapper">
-                            <img src="https://picsum.photos/seed/web1/600/400" alt="Project 1" class="project-img">
-                        </div>
-                        <div class="project-content">
-                            <div>
-                                <h3>Neon Finance Dashboard</h3>
-                                <div class="project-tags">
-                                    <span class="tag">React</span>
-                                    <span class="tag">D3.js</span>
-                                    <span class="tag">Dashboard</span>
-                                </div>
-                                <p style="color: #bbb; font-size: 0.9rem;">A futuristic financial data visualization
-                                    platform with real-time updates.</p>
-                            </div>
-                            <a href="#" class="project-btn hover-target">View Case Study</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 2 -->
-                <div class="project-card glass hidden-el">
-                    <div class="project-inner">
-                        <div class="project-img-wrapper">
-                            <img src="https://picsum.photos/seed/web2/600/400" alt="Project 2" class="project-img">
-                        </div>
-                        <div class="project-content">
-                            <div>
-                                <h3>E-Commerce 3D</h3>
-                                <div class="project-tags">
-                                    <span class="tag">Three.js</span>
-                                    <span class="tag">WebGL</span>
-                                    <span class="tag">Shopify</span>
-                                </div>
-                                <p style="color: #bbb; font-size: 0.9rem;">An immersive shopping experience featuring 3D
-                                    product models.</p>
-                            </div>
-                            <a href="#" class="project-btn hover-target">View Case Study</a>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Project 3 -->
-                <div class="project-card glass hidden-el">
-                    <div class="project-inner">
-                        <div class="project-img-wrapper">
-                            <img src="https://picsum.photos/seed/web3/600/400" alt="Project 3" class="project-img">
-                        </div>
-                        <div class="project-content">
-                            <div>
-                                <h3>Crypto Agency Landing</h3>
-                                <div class="project-tags">
-                                    <span class="tag">HTML/CSS</span>
-                                    <span class="tag">GSAP</span>
-                                    <span class="tag">Landing</span>
-                                </div>
-                                <p style="color: #bbb; font-size: 0.9rem;">High-conversion landing page with complex
-                                    scroll animations.</p>
-                            </div>
-                            <a href="#" class="project-btn hover-target">View Case Study</a>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <div class="container">
-            <h2 class="section-title hidden-el">Get In Touch</h2>
-            <div class="contact-container glass hidden-el">
-                <form id="contact-form">
-                    <div class="form-group">
-                        <input type="text" id="name" class="form-input" placeholder=" " required>
-                        <label for="name" class="form-label">Your Name</label>
-                    </div>
-                    <div class="form-group">
-                        <input type="email" id="email" class="form-input" placeholder=" " required>
-                        <label for="email" class="form-label">Email Address</label>
-                    </div>
-                    <div class="form-group">
-                        <textarea id="message" class="form-input" rows="5" placeholder=" " required></textarea>
-                        <label for="message" class="form-label">Your Message</label>
-                    </div>
-                    <button type="submit" class="btn btn-primary hover-target"
-                        style="width: 100%; border-radius: 10px;">Send Message</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <!-- Footer Section -->
-    <footer class="glass-footer">
-        <div class="container footer-container">
-
-            <!-- Brand Section -->
-            <div class="footer-brand">
-                <a href="#" class="logo">SL <span>Sanduwa</span> Creation</a>
-                <p class="tagline">Crafting ultra-modern digital experiences with passion and precision.</p>
-            </div>
-
-            <!-- Social Icons -->
-            <div class="footer-social">
-                <a href="#" class="social-icon hover-target" aria-label="GitHub">
-                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path
-                            d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
-                        </path>
-                    </svg>
-                </a>
-                <a href="#" class="social-icon hover-target" aria-label="LinkedIn">
-                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
-                        <rect x="2" y="9" width="4" height="12"></rect>
-                        <circle cx="4" cy="4" r="2"></circle>
-                    </svg>
-                </a>
-                <a href="#" class="social-icon hover-target" aria-label="Twitter">
-                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <path
-                            d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z">
-                        </path>
-                    </svg>
-                </a>
-                <a href="#" class="social-icon hover-target" aria-label="Instagram">
-                    <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none"
-                        stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
-                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
-                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
-                    </svg>
-                </a>
-            </div>
-
-            <!-- Copyright & Links -->
-            <div class="footer-bottom">
-                <div class="copyright">
-                    <p>&copy; 2023 SL Sanduwa creation. All Rights Reserved.</p>
-                </div>
-                <div class="footer-links">
-                    <a href="#" class="hover-target">Privacy Policy</a>
-                    <a href="#" class="hover-target">Terms of Service</a>
-                </div>
-            </div>
-
-        </div>
-    </footer>
-
-    <!-- Back to Top -->
-    <a href="#" class="back-to-top hover-target">↑</a>
-
-    <!-- Toast -->
-    <div id="toast">Message Sent Successfully!</div>
-
-    <script src="script.js"></script>
-</body>
-
-
-</html>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="nav" aria-label="Main navigation"><div class="wrap nav-inner"><a class="brand" href="#home"><span>&lt;/&gt;</span> ASG<span>.</span></a><button class="menu" aria-expanded="false" aria-controls="links">Menu</button><div id="links" class="links"><a href="#about">About</a><a href="#work">Projects</a><a href="#stack">Stack</a><a href="#journey">Journey</a><a href="#contact">Contact</a></div><button id="theme" aria-label="Switch to light theme">Light</button></div></nav>
+<main id="main">
+<header id="home" class="wrap hero">
+<div class="hero-copy"><p class="eyebrow"><span class="status"></span> AVAILABLE FOR IT OPPORTUNITIES</p><h1>Building digital<br>solutions<span class="accent">.</span><br><span class="gradient">Engineering ideas.</span></h1><p class="intro">I'm <strong>Anushka Sandaruwan Gunawardhana</strong>, a software engineering undergraduate focused on full-stack web development, AI applications and workflow automation.</p><div class="actions"><a class="button primary" href="#work">Explore projects <span aria-hidden="true">↗</span></a><a class="button" href="https://github.com/code-SLSanduwaCreation-io">GitHub profile ↗</a></div><p class="meta">Based in Pannala, Sri Lanka · Internship / junior / remote opportunities</p></div>
+<div class="terminal" aria-label="Illustrative developer profile code"><div class="terminal-top"><span class="dots" aria-hidden="true">● ● ●</span><span>developer.ts</span><span>TS</span></div><pre><code><span class="muted">// My developer profile</span>
+<span class="purple">const</span> developer = {
+  name: <span class="green">"Anushka"</span>,
+  focus: [
+    <span class="green">"Full-stack web"</span>,
+    <span class="green">"AI applications"</span>,
+    <span class="green">"Automation"</span>
+  ],
+  learning: <span class="purple">true</span>,
+  graduation: <span class="orange">2027</span>
+};</code></pre><div class="terminal-bottom"><span class="status"></span> Building, learning, iterating<span class="blink">_</span></div></div>
+</header>
+<section id="about" class="wrap section"><p class="eyebrow">01 / ABOUT</p><h2>From ideas to working software.</h2><div class="about-grid"><div class="panel"><h3>Engineering with purpose</h3><p>I pursue a BSc (Hons) in Software Engineering at the Java Institute for Advanced Technology. Since around 2020, I have explored independent web development, digital publishing and freelance digital services.</p><p>I enjoy designing usable interfaces, connecting APIs, managing databases and building tools for repetitive business workflows. I use AI-assisted development alongside code review, debugging and testing.</p></div><div class="panel"><h3>What I work on</h3><div class="feature"><span>01</span><div><strong>Full-stack applications</strong><p>Responsive interfaces, backend services and databases.</p></div></div><div class="feature"><span>02</span><div><strong>AI integration</strong><p>Structured generation, API integration and developer tools.</p></div></div><div class="feature"><span>03</span><div><strong>Automation</strong><p>Desktop tools, browser workflows and messaging utilities.</p></div></div></div></div></section>
+<section id="work" class="wrap section"><p class="eyebrow">02 / SELECTED WORK</p><h2>Projects built to solve problems.</h2><p class="lead">Selected independent projects. Architecture illustrations are conceptual, not screenshots. Business-sensitive source code remains private.</p><div class="filters" aria-label="Filter projects"><button class="filter active" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="web" aria-pressed="false">Full-stack</button><button class="filter" data-filter="ai" aria-pressed="false">AI</button><button class="filter" data-filter="automation" aria-pressed="false">Automation</button></div>
+<div class="projects">
+<article class="project panel" data-category="web ai"><div class="diagram ai"><span class="diagram-label">SYSTEM / 01</span><div class="nodes"><span>React UI</span><b>→</b><span>Node API</span><b>→</b><span>Gemini</span></div><small>Server-side credentials · Session authentication</small></div><div class="project-body"><p class="eyebrow">AI APPLICATION · PRIVATE SOURCE</p><h3>HYPERGEN</h3><p>AI-powered static website and Blogger HTML generator with responsive previews, structured AI output and generation history.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>Gemini API</span></div><details><summary>Technical case study</summary><p><strong>Challenge:</strong> Reduce repetitive web content generation and HTML preparation.</p><p><strong>Approach:</strong> React interface with a Node.js API, session-based authentication, server-side provider credentials, input validation and isolated previews.</p><p><strong>Validation:</strong> Mock backend security tests were developed; full frontend build and live provider testing remain pending.</p></details></div></article>
+<article class="project panel" data-category="web"><div class="diagram commerce"><span class="diagram-label">SYSTEM / 02</span><div class="nodes"><span>Storefront</span><b>→</b><span>Orders</span><b>→</b><span>SQLite</span></div><small>Customer sessions · Administration · Supplier API</small></div><div class="project-body"><p class="eyebrow">FULL-STACK · PRIVATE SOURCE</p><h3>Digital Products Storefront</h3><p>Multilingual commerce application featuring customer accounts, bank payment verification, order tracking and an administration workspace.</p><div class="tags"><span>React</span><span>TypeScript</span><span>Node.js</span><span>SQLite</span><span>Vitest</span></div><details><summary>Technical case study</summary><p><strong>Challenge:</strong> Organize digital product purchasing and order administration.</p><p><strong>Approach:</strong> Server-backed storage, customer sessions, supplier integration and email verification.</p><p><strong>Validation:</strong> Unit and end-to-end test files are present; independent full runtime verification remains pending.</p></details></div></article>
+<article class="project panel" data-category="automation"><div class="diagram automation"><span class="diagram-label">SYSTEM / 03</span><div class="nodes"><span>Desktop UI</span><b>→</b><span>Node.js</span><b>→</b><span>Workflow</span></div><small>Profile configuration · Queue · Logs · Analytics</small></div><div class="project-body"><p class="eyebrow">DESKTOP AUTOMATION · PRIVATE SOURCE</p><h3>Publishing Automation Desktop</h3><p>Windows desktop tool for organizing publishing queues, profiles, execution logs and browser-based tasks.</p><div class="tags"><span>C#</span><span>Windows Forms</span><span>JavaScript</span><span>Playwright</span></div><details><summary>Technical case study</summary><p><strong>Challenge:</strong> Manage repetitive publishing tasks through one interface.</p><p><strong>Approach:</strong> Windows Forms launcher coordinates local Node.js scripts, a visual queue and analytics views.</p><p><strong>Validation:</strong> Used locally on Windows; clean-install compatibility remains unverified.</p></details></div></article>
+<article class="project panel" data-category="automation ai"><div class="diagram workflow"><span class="diagram-label">SYSTEM / 04</span><div class="nodes"><span>Input</span><b>→</b><span>Workflow</span><b>→</b><span>Output</span></div><small>Reusable stages · Structured content preparation</small></div><div class="project-body"><p class="eyebrow">WORKFLOW TOOLS · LOCAL PROJECT</p><h3>Content Workflow Suite</h3><p>Custom tools for organizing recipe and roundup content preparation into repeatable workflows for an independent publishing platform.</p><div class="tags"><span>Web tools</span><span>Workflow automation</span><span>AI-assisted development</span></div><details><summary>Technical case study</summary><p><strong>Challenge:</strong> Make multi-stage content preparation more consistent.</p><p><strong>Approach:</strong> Organize repetitive inputs and outputs into reusable stages.</p><p><strong>Status:</strong> Completed for local use according to the developer; source review pending.</p></details></div></article>
+</div></section>
+<section id="stack" class="wrap section"><p class="eyebrow">03 / TECHNOLOGY</p><h2>My working toolkit.</h2><div class="stack-grid"><div class="panel"><h3>Frontend</h3><div class="tags"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>TypeScript</span><span>React</span><span>Next.js</span><span>Bootstrap</span><span>Tailwind CSS</span></div></div><div class="panel"><h3>Backend & data</h3><div class="tags"><span>Node.js</span><span>Express</span><span>PHP</span><span>Python</span><span>SQL</span><span>MySQL</span><span>MongoDB</span></div></div><div class="panel"><h3>AI, automation & mobile</h3><div class="tags"><span>Gemini API</span><span>Playwright</span><span>React Native</span><span>Expo</span><span>Telegram bots</span></div></div><div class="panel"><h3>Tools & deployment</h3><div class="tags"><span>GitHub</span><span>VS Code</span><span>IntelliJ IDEA</span><span>Postman</span><span>WordPress</span><span>Netlify</span><span>GitHub Pages</span><span>VPS hosting</span></div></div></div><p class="meta">Tools reflect hands-on experience and ongoing learning; no proficiency percentages are claimed.</p></section>
+<section id="journey" class="wrap section"><p class="eyebrow">04 / JOURNEY</p><h2>Learning by building.</h2><div class="about-grid"><div class="panel timeline"><div><small>2023 — EXPECTED 2027</small><h3>BSc (Hons) Software Engineering</h3><p>Java Institute for Advanced Technology · Currently pursuing</p></div><div><small>APPROX. 2021</small><h3>Information Technology Diploma Coursework</h3><p>Wayamba University of Sri Lanka · Coursework completed; certificate not obtained.</p></div><div><small>APPROX. 2020 — PRESENT</small><h3>Independent digital projects</h3><p>Web development, automation, digital publishing and freelance digital services.</p></div></div><div class="panel"><p class="eyebrow">DIGITAL PUBLISHING / SELECTED RESULTS</p><div class="metrics"><div><strong>11.76M</strong><span>Combined impressions</span></div><div><strong>1.16M+</strong><span>Combined engagements</span></div><div><strong>97.97K</strong><span>Combined saves</span></div></div><p class="meta">Reported analytics across two independently managed niche accounts; reporting period not confirmed. Not attributed to any single software tool.</p></div></div></section>
+<section id="contact" class="wrap section"><div class="panel contact"><p class="eyebrow">05 / CONTACT</p><h2>Let's build something useful.</h2><p>Open to software engineering internships, junior developer roles and suitable freelance or remote opportunities.</p><div class="actions"><a class="button primary" href="https://www.linkedin.com/in/anushka-sandaruwan-gunawardhana/">Connect on LinkedIn ↗</a><a class="button" href="https://github.com/code-SLSanduwaCreation-io">Explore GitHub ↗</a></div></div></section>
+</main><footer class="wrap footer"><span>© <span id="year">2026</span> Anushka Sandaruwan Gunawardhana</span><a href="#home">Back to top ↑</a></footer>
+</body></html>
