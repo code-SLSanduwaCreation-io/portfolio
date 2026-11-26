@@ -43,3 +43,7 @@ No package installation is needed. For a local HTTP preview, if Python is instal
 ## Content maintenance
 
 Keep project descriptions aligned with the CV and actual implementation. Label conceptual architecture illustrations as such; do not present them as screenshots. Do not publish original business names, account identities, credentials, private repository details or a CV containing private contact information. Contact links replace a simulated contact form. Deployment and browser checks must be verified independently for each revision.
+
+## Interactive public demos
+
+[Developer Lab](https://code-slsanduwacreation-io.github.io/portfolio/demos/) provides four standalone browser-based demos with synthetic data. See [demo documentation](demos/README.md) for features, local testing and limitations. No private project code or live credentials are needed.
