@@ -51,3 +51,7 @@ Keep project descriptions aligned with the CV and actual implementation. Label c
 ## Studio visual system
 
 The portfolio adds an original IDE-inspired visual layer (`studio.css`) and interactive behavior (`studio.js`): editable-view code tabs (illustrative snippets), conceptual animated architecture, pointer glow, keyboard quick navigation, and an honest planned-learning section. The Developer Lab retains its separate interface and source. No external animation library or credentials are required. Browser smoke testing is still required after deployment.
+
+## Public web CV
+
+[View the HTML CV](https://code-slsanduwacreation-io.github.io/portfolio/cv/). Standalone semantic HTML, responsive IDE-inspired layout, shared theme preference and A4 print stylesheet. Personal contact details and business identifiers are omitted. Original PDF and Word files are not published. Use the browser print dialog to save the public edition as PDF; pagination varies with browser settings.
